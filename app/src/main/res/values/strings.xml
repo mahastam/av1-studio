@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">AV1 Studio</string>
+    <string name="app_subtitle">SVT-AV1 v4.3.1 · Galaxy S20 FE 5G</string>
+
+    <!-- Navigation -->
+    <string name="nav_compress">فشرده‌سازی</string>
+    <string name="nav_codec">تنظیمات</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_device">دستگاه</string>
+
+    <!-- Compress Screen -->
+    <string name="pick_video_title">انتخاب ویدیو برای فشرده‌سازی</string>
+    <string name="pick_video_subtitle">انتخاب ایمن بدون نیاز به دسترسی کامل حافظه (Photo Picker اندروید ۱۳)</string>
+    <string name="pick_video_button">انتخاب ویدیو</string>
+    <string name="change_video_button">تغییر ویدیو</string>
+    <string name="quick_presets_title">پروفایل‌های آماده (Snapdragon 865)</string>
+    <string name="start_compress">شروع فشرده‌سازی</string>
+    <string name="cancel_compress">لغو عملیات</string>
+    <string name="compressing_title">در حال فشرده‌سازی ویدیو…</string>
+    <string name="estimated_output">حجم تخمینی خروجی</string>
+    <string name="estimated_savings">صرفه‌جویی تخمینی</string>
+    <string name="compression_done">فشرده‌سازی با موفقیت انجام شد</string>
+    <string name="saved_to_gallery">ذخیره در Movies/AV1Studio</string>
+    <string name="action_play">پخش</string>
+    <string name="action_share">اشتراک</string>
+    <string name="action_copy_cli">کپی دستور</string>
+    <string name="copied_snackbar">دستور SVT-AV1 v4.3.1 در حافظه کپی شد</string>
+    <string name="no_player_error">برنامه‌ای برای پخش ویدیو پیدا نشد</string>
+
+    <!-- Engine Banner -->
+    <string name="engine_native_ready">SVT-AV1 v4.3.1 بومی فعال است</string>
+    <string name="engine_media3_fallback">تبدیل فوری با Media3 · پروفایل SVT-AV1 4.3.1</string>
+    <string name="engine_av1_system">AV1 سیستمی (MediaCodec) پشتیبانی می‌شود</string>
+    <string name="engine_s20fe_note">اندروید ۱۳ روی S20 FE 5G انکودر سیستمی AV1 ندارد؛ فشرده‌سازی مستقیم با HEVC/AVC سخت‌افزاری کوالکام انجام می‌شود و برای AV1 واقعی با SVT-AV1 4.3.1، راهنمای کامپایل NDK در تب «دستگاه» آماده است.</string>
+
+    <!-- Codec Settings Screen -->
+    <string name="section_engine_title">موتور و کدک خروجی</string>
+    <string name="section_rate_title">سرعت و کنترل کیفیت (SVT-AV1 4.3.1)</string>
+    <string name="section_fgs_title">سنتز فیلم‌گرین (نسخه ۴.۳.۱)</string>
+    <string name="section_video_title">تصویر، رنگ و رزولوشن</string>
+    <string name="section_s865_title">بهینه‌سازی Snapdragon 865 و حرارت</string>
+    <string name="section_audio_title">صدا و فرمت فایل</string>
+    <string name="section_cli_title">دستور آماده SVT-AV1 v4.3.1</string>
+    <string name="reset_defaults">بازنشانی پیش‌فرض S20 FE</string>
+    <string name="save_profile">ذخیره پروفایل</string>
+    <string name="profile_name_hint">نام پروفایل (مثلاً ویدیوهای ۴K سفر)</string>
+    <string name="confirm">ذخیره</string>
+    <string name="cancel">انصراف</string>
+
+    <!-- History Screen -->
+    <string name="history_empty_title">هنوز ویدیویی فشرده نشده است</string>
+    <string name="history_empty_subtitle">پس از اولین فشرده‌سازی، جزئیات حجم قبل و بعد، درصد صرفه‌جویی و لینک پخش اینجا نمایش داده می‌شود.</string>
+    <string name="clear_history">پاک‌سازی تاریخچه</string>
+    <string name="stat_total_jobs">ویدیوها</string>
+    <string name="stat_total_saved">فضای آزادشده</string>
+    <string name="stat_avg_ratio">میانگین کاهش</string>
+
+    <!-- Device Screen -->
+    <string name="device_hardware_title">مشخصات زنده سخت‌افزار</string>
+    <string name="device_thermal_title">وضعیت حرارت و باتری</string>
+    <string name="device_codecs_title">انکودرهای ویدیویی شناسایی‌شده (MediaCodec)</string>
+    <string name="device_ndk_title">راهنمای فعال‌سازی بومی SVT-AV1 v4.3.1 (NDK)</string>
+    <string name="refresh_telemetry">به‌روزرسانی</string>
+</resources>

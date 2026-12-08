@@ -1,0 +1,6 @@
+{
+  "name": "AV1 Studio",
+  "description": "فشرده‌ساز ویدیو با تنظیمات پیشرفته SVT-AV1 4.3.1 و موتور تبدیل بهینه‌شده برای Galaxy S20 FE 5G (اندروید ۱۳)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
