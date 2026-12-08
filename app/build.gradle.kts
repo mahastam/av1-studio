@@ -29,20 +29,31 @@ android {
         cmake {
           arguments += listOf(
             "-DANDROID_STL=c++_shared",
+            "-DCMAKE_POSITION_INDEPENDENT_CODE=ON",
             "-DBUILD_SHARED_LIBS=OFF",
+            "-DBUILD_ENC=ON",
+            "-DBUILD_DEC=OFF",
             "-DBUILD_APPS=OFF",
             "-DBUILD_TESTING=OFF",
+            "-DCOVERAGE=OFF",
             "-DENABLE_AVX512=OFF",
-            "-DSVT_AV1_MOBILE_BUILD=ON"
+            "-DENABLE_NEON=ON",
+            "-DENABLE_NEON_DOTPROD=ON",
+            "-DENABLE_NEON_I8MM=OFF",
+            "-DENABLE_SVE=OFF",
+            "-DENABLE_SVE2=OFF",
+            "-DMOBILE_BUILD=ON",
+            "-DREPRODUCIBLE_BUILDS=ON"
           )
-          cFlags += listOf("-O3", "-march=armv8.2-a+dotprod+fp16")
-          cppFlags += listOf("-O3", "-std=c++17", "-march=armv8.2-a+dotprod+fp16")
+          cFlags += listOf("-O3")
+          cppFlags += listOf("-O3", "-std=c++17")
         }
       }
     }
   }
 
   if (file("src/main/cpp/SVT-AV1/CMakeLists.txt").exists()) {
+    ndkVersion = "26.1.10909125"
     externalNativeBuild {
       cmake {
         path = file("src/main/cpp/CMakeLists.txt")
