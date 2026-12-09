@@ -38,6 +38,10 @@ jobs:
       - name: Build debug APK
         shell: bash
         run: |
+          set -o pipefail
+          NDK=$ANDROID_HOME/ndk/26.1.10909125
+          export PATH="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH"
+          which llvm-ar
           chmod +x ./gradlew
           ./gradlew assembleDebug --stacktrace 2>&1 | tee build.log
       - name: Show errors
